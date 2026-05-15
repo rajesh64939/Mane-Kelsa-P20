@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mane-Kelsa</string>
+    <string name="login_title">वापसी पर स्वागत है</string>
+    <string name="register_title">खाता बनाएं</string>
+    <string name="email_hint">ईमेल</string>
+    <string name="password_hint">पासवर्ड</string>
+    <string name="confirm_password_hint">पासवर्ड की पुष्टि करें</string>
+    <string name="login_button">लॉग इन करें</string>
+    <string name="register_button">रजिस्टर करें</string>
+    <string name="no_account_text">क्या आपके पास खाता नहीं है? रजिस्टर करें</string>
+    <string name="have_account_text">क्या आपके पास पहले से खाता है? लॉग इन करें</string>
+    <string name="home_title">माने-केल्सा होम</string>
+    <string name="error_invalid_email">कृपया एक वैध ईमेल दर्ज करें</string>
+    <string name="error_password_length">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए</string>
+    <string name="error_passwords_match">पासवर्ड मेल नहीं खाते</string>
+</resources>

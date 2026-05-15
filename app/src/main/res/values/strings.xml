@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Mane-Kelsa</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="register_title">Create Account</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="no_account_text">Don\'t have an account? Register</string>
+    <string name="have_account_text">Already have an account? Login</string>
+    <string name="home_title">Mane-Kelsa Home</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_password_length">Password must be at least 6 characters</string>
+    <string name="error_passwords_match">Passwords do not match</string>
+</resources>
